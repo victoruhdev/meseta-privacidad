@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Política de Privacidad · Meseta (Rutas Bus CyL)</title>
+  <meta name="description" content="Política de privacidad oficial de Meseta (es.mesetabus.app), aplicación ciudadana offline-first de rutas de autobús en Castilla y León.">
+  <style>
+    :root {
+      color-scheme: light dark;
+      --primary: #A0153E;
+      --primary-container: #FFD9DE;
+      --on-primary-container: #400014;
+      --bg: #FFF8F6;
+      --surface: #FFFFFF;
+      --surface-soft: #F8EBEB;
+      --text: #231919;
+      --muted: #534344;
+      --border: #D7C1C3;
+      --wheat: #7A5900;
+      --wheat-bg: #FFDF9E;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --primary: #FFB2BC;
+        --primary-container: #8A0B33;
+        --on-primary-container: #FFD9DE;
+        --bg: #1A1112;
+        --surface: #231919;
+        --surface-soft: #271D1E;
+        --text: #F0DEDF;
+        --muted: #D7C1C3;
+        --border: #534344;
+        --wheat: #F0C048;
+        --wheat-bg: #5C4300;
+      }
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      font-size: 16px;
+    }
+
+    header {
+      background: linear-gradient(135deg, #B8183F, #6C0B29);
+      color: #FFFFFF;
+      padding: 40px 20px 32px;
+    }
+
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+    }
+
+    .brand-row {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 12px;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 4px 12px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.16);
+      font-size: 0.85rem;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(1.7rem, 3.5vw, 2.25rem);
+      line-height: 1.2;
+    }
+
+    .subtitle {
+      margin: 8px 0 0;
+      color: rgba(255, 255, 255, 0.9);
+      font-size: 1rem;
+    }
+
+    main {
+      padding: 28px 20px 56px;
+    }
+
+    .summary-card {
+      background: var(--primary-container);
+      color: var(--on-primary-container);
+      border-radius: 16px;
+      padding: 20px 22px;
+      margin-bottom: 24px;
+    }
+
+    .summary-card strong {
+      display: block;
+      margin-bottom: 6px;
+      font-size: 1.05rem;
+    }
+
+    section {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 22px 24px;
+      margin-bottom: 18px;
+    }
+
+    h2 {
+      margin: 0 0 12px;
+      font-size: 1.2rem;
+      color: var(--primary);
+    }
+
+    p {
+      margin: 0 0 12px;
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+
+    ul {
+      margin: 0;
+      padding-left: 20px;
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+
+    li:last-child {
+      margin-bottom: 0;
+    }
+
+    .disclaimer {
+      background: var(--surface-soft);
+      border-left: 4px solid var(--primary);
+    }
+
+    .meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 24px;
+      margin-top: 14px;
+      font-size: 0.92rem;
+      color: rgba(255, 255, 255, 0.88);
+    }
+
+    a {
+      color: var(--primary);
+      font-weight: 600;
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.9em;
+      background: var(--surface-soft);
+      padding: 2px 6px;
+      border-radius: 6px;
+    }
+
+    footer {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 0 20px 36px;
+      color: var(--muted);
+      font-size: 0.9rem;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <div class="brand-row">
+        <span class="badge">Meseta · es.mesetabus.app</span>
+      </div>
+      <h1>Política de Privacidad</h1>
+      <p class="subtitle">Información transparente sobre datos, permisos opcionales y conexiones de red en Meseta: Rutas Bus CyL.</p>
+      <div class="meta">
+        <span><strong>Última actualización:</strong> 22 de noviembre de 2026</span>
+        <span><strong>Contacto:</strong> victorub.dev@gmail.com</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="summary-card">
+      <strong>Resumen directo</strong>
+      Meseta funciona sin cuentas de usuario, sin registro, sin anuncios, sin SDKs de analítica invasiva y sin venta o cesión de datos personales a terceros.
+    </div>
+
+    <section>
+      <h2>1. Responsable y ámbito</h2>
+      <p>Esta política describe el tratamiento de información en la aplicación Android <strong>Meseta</strong> (título en Google Play: <em>Meseta: Rutas Bus CyL</em>, identificador de paquete <code>es.mesetabus.app</code>).</p>
+      <p>Para cualquier consulta o aviso relacionado con la privacidad o el funcionamiento de la app, puedes escribir a <a href="mailto:victorub.dev@gmail.com">victorub.dev@gmail.com</a>.</p>
+    </section>
+
+    <section>
+      <h2>2. Información guardada únicamente en tu dispositivo</h2>
+      <p>El catálogo completo de <strong>2.566 rutas</strong> y <strong>4.688 localidades</strong> de Castilla y León viaja empaquetado en la propia app, incluyendo paradas intermedias detalladas y horarios orientativos en <strong>1.677 rutas</strong> (Transporte a la Demanda, Prestación Conjunta, Regular y Metropolitano). Las preferencias que configuras se almacenan únicamente de forma local en tu dispositivo:</p>
+      <ul>
+        <li><strong>Rutas favoritas y últimos filtros:</strong> guardados mediante Android DataStore Preferences para no perder tus favoritos entre sesiones o actualizaciones.</li>
+        <li><strong>Preferencias visuales:</strong> selección de tema (<em>Sistema</em>, <em>Claro</em> u <em>Oscuro</em>) y uso opcional de colores dinámicos en Android 12+.</li>
+        <li><strong>Caché local de trazados de carretera:</strong> geometrías orientativas ya consultadas para reducir consumo de datos y permitir su visualización sin cobertura.</li>
+      </ul>
+      <p style="margin-top: 12px;">No mantenemos servidores propios con cuentas ni perfiles. Al desinstalar la app o borrar sus datos desde Ajustes de Android, toda esta información se elimina.</p>
+    </section>
+
+    <section>
+      <h2>3. Permiso de ubicación en primer plano (opcional)</h2>
+      <p>Puedes usar el buscador, las rutas, los pueblos y el mapa sin conceder permisos de ubicación. Solo cuando pulsas <strong>«Cerca de mí»</strong> o el botón de centrar el mapa en tu posición, la app solicita acceso en <strong>primer plano</strong> (<code>ACCESS_COARSE_LOCATION</code> / <code>ACCESS_FINE_LOCATION</code>).</p>
+      <ul>
+        <li>Se utiliza exclusivamente en memoria dentro del móvil para centrar el mapa y calcular la distancia hasta las paradas del catálogo público.</li>
+        <li><strong>Nunca</strong> se solicita acceso en segundo plano.</li>
+        <li><strong>Nunca</strong> se almacena un historial de desplazamientos ni se envían tus coordenadas GPS a servidores propios o publicitarios.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>4. Conexiones externas técnicas</h2>
+      <p>Cuando dispones de internet y utilizas funciones en línea, la app realiza únicamente las siguientes peticiones:</p>
+      <ul>
+        <li><strong>Cartografía OpenFreeMap / OpenStreetMap:</strong> descarga teselas vectoriales de calles desde <code>tiles.openfreemap.org</code> para renderizar el mapa interactivo. Como cualquier petición HTTPS, el servidor de mapas recibe técnicamente tu dirección IP para entregar las teselas.</li>
+        <li><strong>Cálculo orientativo de trazado por carretera (OSRM):</strong> al abrir el detalle de una ruta no cacheada, se consultan coordenadas públicas de las localidades y paradas de la línea en <code>router.project-osrm.org</code>. Nunca se envía la ubicación del dispositivo.</li>
+        <li><strong>Acciones iniciadas por el usuario:</strong> abrir enlaces a webs oficiales de operadores, gestión BusCyL, reservas de Transporte a la Demanda, correo electrónico o marcado telefónico abre la app externa correspondiente en tu teléfono.</li>
+      </ul>
+    </section>
+
+    <section class="disclaimer">
+      <h2>5. Independencia, fuentes de datos y atribución oficial</h2>
+      <p><strong>Meseta es una aplicación ciudadana independiente.</strong> No está afiliada, patrocinada ni respaldada por la Junta de Castilla y León, por BusCyL ni por las empresas concesionarias.</p>
+      <ul>
+        <li><strong>Junta de Castilla y León:</strong> catálogo público de rutas BusCyL (actualización de <strong>02/09/2026</strong>) y Portal de Transporte a la Demanda y Prestación Conjunta (<code>TRANSLADEM-WEB</code>), reutilizados conforme a la <strong>Ley 37/2007</strong> sobre reutilización de la información del sector público y el <strong>Decreto 30/2017</strong> de Castilla y León.</li>
+        <li><strong>Punto de Acceso Nacional de Transporte (MITMA / NAP) y feeds GTFS públicos locales:</strong> empleados para incorporar paradas detalladas y horarios orientativos de líneas regulares y metropolitanas.</li>
+      </ul>
+      <p style="margin-top: 12px;">Los horarios mostrados son <strong>orientativos</strong>; confirma siempre las horas vigentes, reservas e incidencias en <a href="https://www.buscyl.es" rel="noopener noreferrer">buscyl.es</a> o en la web oficial de cada operador.</p>
+    </section>
+  </main>
+
+  <footer>
+    Meseta · es.mesetabus.app · Contacto: <a href="mailto:victorub.dev@gmail.com">victorub.dev@gmail.com</a>
+  </footer>
+</body>
+</html>
